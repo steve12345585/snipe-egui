@@ -940,8 +940,8 @@ dependencies = [
 name = "confirm_exit"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -1105,52 +1105,52 @@ checksum = "f27ae1dd37df86211c42e150270f82743308803d90a6f6e6651cd730d5e1732f"
 name = "custom_3d_glow"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
 name = "custom_font"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
 name = "custom_font_style"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
 name = "custom_keypad"
 version = "0.1.0"
 dependencies = [
- "eframe",
- "egui_extras",
  "env_logger",
+ "snipe-eframe",
+ "snipe-egui-extras",
 ]
 
 [[package]]
 name = "custom_style"
 version = "0.1.0"
 dependencies = [
- "eframe",
- "egui_demo_lib",
- "egui_extras",
  "env_logger",
  "image",
+ "snipe-eframe",
+ "snipe-egui-demo-lib",
+ "snipe-egui-extras",
 ]
 
 [[package]]
 name = "custom_window_frame"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -1290,270 +1290,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d8b14ccef22fc6f5a8f4d7d768562a182c04ce9a3b3157b91390b52ddfdf1a76"
 
 [[package]]
-name = "ecolor"
-version = "0.37.0"
-dependencies = [
- "bytemuck",
- "cint",
- "color-hex",
- "document-features",
- "emath",
- "serde",
-]
-
-[[package]]
-name = "eframe"
-version = "0.37.0"
-dependencies = [
- "ahash",
- "bytemuck",
- "directories",
- "document-features",
- "egui",
- "egui-wgpu",
- "egui-winit",
- "egui_glow",
- "egui_inspection",
- "egui_system_font_provider",
- "glow",
- "glutin",
- "glutin-winit",
- "image",
- "js-sys",
- "log",
- "objc2 0.6.4",
- "objc2-app-kit 0.3.2",
- "objc2-foundation 0.3.2",
- "parking_lot",
- "percent-encoding",
- "pollster 1.0.1",
- "profiling",
- "raw-window-handle",
- "ron",
- "send_wrapper",
- "serde",
- "static_assertions",
- "wasm-bindgen",
- "wasm-bindgen-test",
- "web-sys",
- "web-time",
- "wgpu",
- "windows-sys 0.61.2",
- "winit",
-]
-
-[[package]]
-name = "egui"
-version = "0.37.0"
-dependencies = [
- "accesskit",
- "ahash",
- "backtrace",
- "bitflags 2.13.1",
- "document-features",
- "emath",
- "epaint",
- "itertools 0.15.0",
- "log",
- "nohash-hasher",
- "profiling",
- "ron",
- "serde",
- "skrifa",
- "smallvec",
- "unicode-segmentation",
- "web-sys",
-]
-
-[[package]]
-name = "egui-wgpu"
-version = "0.37.0"
-dependencies = [
- "ahash",
- "bytemuck",
- "document-features",
- "egui",
- "epaint",
- "log",
- "pollster 1.0.1",
- "profiling",
- "thiserror 2.0.20",
- "type-map",
- "web-time",
- "wgpu",
- "winit",
-]
-
-[[package]]
-name = "egui-winit"
-version = "0.37.0"
-dependencies = [
- "accesskit_winit",
- "arboard",
- "block2 0.6.2",
- "bytemuck",
- "document-features",
- "egui",
- "image",
- "log",
- "objc2 0.6.4",
- "objc2-app-kit 0.3.2",
- "objc2-foundation 0.3.2",
- "objc2-ui-kit 0.3.2",
- "parking_lot",
- "profiling",
- "raw-window-handle",
- "serde",
- "smithay-clipboard",
- "softbuffer",
- "wayland-cursor",
- "web-time",
- "webbrowser",
- "windows-sys 0.61.2",
- "winit",
-]
-
-[[package]]
-name = "egui_demo_app"
-version = "0.37.0"
-dependencies = [
- "accesskit",
- "accesskit_consumer",
- "bytemuck",
- "eframe",
- "egui",
- "egui_demo_lib",
- "egui_extras",
- "egui_kittest",
- "ehttp",
- "env_logger",
- "image",
- "jiff",
- "log",
- "mimalloc",
- "poll-promise",
- "profiling",
- "puffin",
- "puffin_http",
- "rfd",
- "serde",
- "wasm-bindgen",
- "wasm-bindgen-futures",
- "web-sys",
-]
-
-[[package]]
-name = "egui_demo_lib"
-version = "0.37.0"
-dependencies = [
- "criterion",
- "document-features",
- "egui",
- "egui_extras",
- "egui_kittest",
- "image",
- "jiff",
- "log",
- "mimalloc",
- "rand 0.10.2",
- "serde",
- "unicode_names2",
-]
-
-[[package]]
-name = "egui_extras"
-version = "0.37.0"
-dependencies = [
- "ahash",
- "document-features",
- "egui",
- "egui_kittest",
- "ehttp",
- "enum-map",
- "image",
- "itertools 0.15.0",
- "jiff",
- "log",
- "mime_guess2",
- "profiling",
- "resvg",
- "serde",
- "syntect",
- "tempfile",
-]
-
-[[package]]
-name = "egui_glow"
-version = "0.37.0"
-dependencies = [
- "bytemuck",
- "document-features",
- "egui",
- "egui-winit",
- "glow",
- "glutin",
- "glutin-winit",
- "log",
- "profiling",
- "winit",
-]
-
-[[package]]
-name = "egui_inspection"
-version = "0.37.0"
-dependencies = [
- "document-features",
- "egui",
- "image",
- "log",
- "rmp-serde",
- "serde",
- "serde_bytes",
-]
-
-[[package]]
-name = "egui_kittest"
-version = "0.37.0"
-dependencies = [
- "dify",
- "document-features",
- "eframe",
- "egui",
- "egui-wgpu",
- "egui_extras",
- "image",
- "kittest",
- "log",
- "open",
- "pollster 1.0.1",
- "serde",
- "tempfile",
- "toml",
- "wgpu",
-]
-
-[[package]]
-name = "egui_system_font_provider"
-version = "0.37.0"
-dependencies = [
- "egui",
- "epaint",
- "fontique",
- "log",
- "poll-promise",
- "skrifa",
- "sys-locale",
- "unicode-script",
-]
-
-[[package]]
 name = "egui_tests"
 version = "0.37.0"
 dependencies = [
- "egui",
- "egui_extras",
- "egui_kittest",
  "image",
+ "snipe-egui",
+ "snipe-egui-extras",
+ "snipe-egui-kittest",
 ]
 
 [[package]]
@@ -1575,16 +1318,6 @@ name = "either"
 version = "1.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "252afb9ae5eaa683babdc6a068b3f5726eb19e05070c731f9b2a23a7c3e8ed34"
-
-[[package]]
-name = "emath"
-version = "0.37.0"
-dependencies = [
- "bytemuck",
- "document-features",
- "mint",
- "serde",
-]
 
 [[package]]
 name = "encode_unicode"
@@ -1685,46 +1418,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "epaint"
-version = "0.37.0"
-dependencies = [
- "ahash",
- "bytemuck",
- "criterion",
- "document-features",
- "ecolor",
- "emath",
- "epaint_default_fonts",
- "font-types",
- "harfrust",
- "log",
- "mimalloc",
- "nohash-hasher",
- "parking_lot",
- "profiling",
- "rayon",
- "self_cell",
- "serde",
- "similar-asserts",
- "skrifa",
- "smallvec",
- "unicode-bidi",
- "unicode-general-category",
- "unicode-properties",
- "unicode-script",
- "unicode-segmentation",
- "vello_cpu",
-]
-
-[[package]]
-name = "epaint_default_fonts"
-version = "0.37.0"
-dependencies = [
- "brotli",
- "brotli-decompressor",
-]
-
-[[package]]
 name = "equivalent"
 version = "1.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1779,8 +1472,8 @@ dependencies = [
 name = "external_eventloop"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
  "winit",
 ]
 
@@ -1788,9 +1481,9 @@ dependencies = [
 name = "external_eventloop_async"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
  "log",
+ "snipe-eframe",
  "tokio",
  "winit",
 ]
@@ -1837,9 +1530,9 @@ checksum = "b97b65636e5b9ef369943878ac74335ba1c55c1cb6adbf1e2c293c624248d693"
 name = "file_dialog"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
  "rfd",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -1902,8 +1595,8 @@ dependencies = [
 name = "font_variations"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -2308,10 +2001,10 @@ name = "hello_android"
 version = "0.1.0"
 dependencies = [
  "android_logger",
- "eframe",
- "egui_demo_lib",
- "egui_extras",
  "log",
+ "snipe-eframe",
+ "snipe-egui-demo-lib",
+ "snipe-egui-extras",
  "winit",
 ]
 
@@ -2319,17 +2012,17 @@ dependencies = [
 name = "hello_world"
 version = "0.1.0"
 dependencies = [
- "eframe",
- "egui_extras",
  "env_logger",
+ "snipe-eframe",
+ "snipe-egui-extras",
 ]
 
 [[package]]
 name = "hello_world_par"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
  "winit",
 ]
 
@@ -2337,8 +2030,8 @@ dependencies = [
 name = "hello_world_simple"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -2506,10 +2199,10 @@ dependencies = [
 name = "images"
 version = "0.1.0"
 dependencies = [
- "eframe",
- "egui_extras",
  "env_logger",
  "image",
+ "snipe-eframe",
+ "snipe-egui-extras",
 ]
 
 [[package]]
@@ -2708,8 +2401,8 @@ dependencies = [
 name = "keyboard_events"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -2970,8 +2663,8 @@ dependencies = [
 name = "multiple_viewports"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -3840,8 +3533,8 @@ dependencies = [
 name = "popups"
 version = "0.37.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -3960,12 +3653,12 @@ dependencies = [
 name = "puffin_profiler"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
  "log",
  "profiling",
  "puffin",
  "puffin_http",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -4437,9 +4130,9 @@ checksum = "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49"
 name = "screenshot"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
  "image",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -4550,9 +4243,9 @@ dependencies = [
 name = "serial_windows"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
  "log",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -4708,6 +4401,313 @@ dependencies = [
 ]
 
 [[package]]
+name = "snipe-ecolor"
+version = "0.37.0"
+dependencies = [
+ "bytemuck",
+ "cint",
+ "color-hex",
+ "document-features",
+ "serde",
+ "snipe-emath",
+]
+
+[[package]]
+name = "snipe-eframe"
+version = "0.37.0"
+dependencies = [
+ "ahash",
+ "bytemuck",
+ "directories",
+ "document-features",
+ "glow",
+ "glutin",
+ "glutin-winit",
+ "image",
+ "js-sys",
+ "log",
+ "objc2 0.6.4",
+ "objc2-app-kit 0.3.2",
+ "objc2-foundation 0.3.2",
+ "parking_lot",
+ "percent-encoding",
+ "pollster 1.0.1",
+ "profiling",
+ "raw-window-handle",
+ "ron",
+ "send_wrapper",
+ "serde",
+ "snipe-egui",
+ "snipe-egui-glow",
+ "snipe-egui-inspection",
+ "snipe-egui-system-font-provider",
+ "snipe-egui-wgpu",
+ "snipe-egui-winit",
+ "static_assertions",
+ "wasm-bindgen",
+ "wasm-bindgen-test",
+ "web-sys",
+ "web-time",
+ "wgpu",
+ "windows-sys 0.61.2",
+ "winit",
+]
+
+[[package]]
+name = "snipe-egui"
+version = "0.37.0"
+dependencies = [
+ "accesskit",
+ "ahash",
+ "backtrace",
+ "bitflags 2.13.1",
+ "document-features",
+ "itertools 0.15.0",
+ "log",
+ "nohash-hasher",
+ "profiling",
+ "ron",
+ "serde",
+ "skrifa",
+ "smallvec",
+ "snipe-emath",
+ "snipe-epaint",
+ "unicode-segmentation",
+ "web-sys",
+]
+
+[[package]]
+name = "snipe-egui-demo-app"
+version = "0.37.0"
+dependencies = [
+ "accesskit",
+ "accesskit_consumer",
+ "bytemuck",
+ "ehttp",
+ "env_logger",
+ "image",
+ "jiff",
+ "log",
+ "mimalloc",
+ "poll-promise",
+ "profiling",
+ "puffin",
+ "puffin_http",
+ "rfd",
+ "serde",
+ "snipe-eframe",
+ "snipe-egui",
+ "snipe-egui-demo-lib",
+ "snipe-egui-extras",
+ "snipe-egui-kittest",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "web-sys",
+]
+
+[[package]]
+name = "snipe-egui-demo-lib"
+version = "0.37.0"
+dependencies = [
+ "criterion",
+ "document-features",
+ "image",
+ "jiff",
+ "log",
+ "mimalloc",
+ "rand 0.10.2",
+ "serde",
+ "snipe-egui",
+ "snipe-egui-extras",
+ "snipe-egui-kittest",
+ "unicode_names2",
+]
+
+[[package]]
+name = "snipe-egui-extras"
+version = "0.37.0"
+dependencies = [
+ "ahash",
+ "document-features",
+ "ehttp",
+ "enum-map",
+ "image",
+ "itertools 0.15.0",
+ "jiff",
+ "log",
+ "mime_guess2",
+ "profiling",
+ "resvg",
+ "serde",
+ "snipe-egui",
+ "snipe-egui-kittest",
+ "syntect",
+ "tempfile",
+]
+
+[[package]]
+name = "snipe-egui-glow"
+version = "0.37.0"
+dependencies = [
+ "bytemuck",
+ "document-features",
+ "glow",
+ "glutin",
+ "glutin-winit",
+ "log",
+ "profiling",
+ "snipe-egui",
+ "snipe-egui-winit",
+ "winit",
+]
+
+[[package]]
+name = "snipe-egui-inspection"
+version = "0.37.0"
+dependencies = [
+ "document-features",
+ "image",
+ "log",
+ "rmp-serde",
+ "serde",
+ "serde_bytes",
+ "snipe-egui",
+]
+
+[[package]]
+name = "snipe-egui-kittest"
+version = "0.37.0"
+dependencies = [
+ "dify",
+ "document-features",
+ "image",
+ "kittest",
+ "log",
+ "open",
+ "pollster 1.0.1",
+ "serde",
+ "snipe-eframe",
+ "snipe-egui",
+ "snipe-egui-extras",
+ "snipe-egui-wgpu",
+ "tempfile",
+ "toml",
+ "wgpu",
+]
+
+[[package]]
+name = "snipe-egui-system-font-provider"
+version = "0.37.0"
+dependencies = [
+ "fontique",
+ "log",
+ "poll-promise",
+ "skrifa",
+ "snipe-egui",
+ "snipe-epaint",
+ "sys-locale",
+ "unicode-script",
+]
+
+[[package]]
+name = "snipe-egui-wgpu"
+version = "0.37.0"
+dependencies = [
+ "ahash",
+ "bytemuck",
+ "document-features",
+ "log",
+ "pollster 1.0.1",
+ "profiling",
+ "snipe-egui",
+ "snipe-epaint",
+ "thiserror 2.0.20",
+ "type-map",
+ "web-time",
+ "wgpu",
+ "winit",
+]
+
+[[package]]
+name = "snipe-egui-winit"
+version = "0.37.0"
+dependencies = [
+ "accesskit_winit",
+ "arboard",
+ "block2 0.6.2",
+ "bytemuck",
+ "document-features",
+ "image",
+ "log",
+ "objc2 0.6.4",
+ "objc2-app-kit 0.3.2",
+ "objc2-foundation 0.3.2",
+ "objc2-ui-kit 0.3.2",
+ "parking_lot",
+ "profiling",
+ "raw-window-handle",
+ "serde",
+ "smithay-clipboard",
+ "snipe-egui",
+ "softbuffer",
+ "wayland-cursor",
+ "web-time",
+ "webbrowser",
+ "windows-sys 0.61.2",
+ "winit",
+]
+
+[[package]]
+name = "snipe-emath"
+version = "0.37.0"
+dependencies = [
+ "bytemuck",
+ "document-features",
+ "mint",
+ "serde",
+]
+
+[[package]]
+name = "snipe-epaint"
+version = "0.37.0"
+dependencies = [
+ "ahash",
+ "bytemuck",
+ "criterion",
+ "document-features",
+ "font-types",
+ "harfrust",
+ "log",
+ "mimalloc",
+ "nohash-hasher",
+ "parking_lot",
+ "profiling",
+ "rayon",
+ "self_cell",
+ "serde",
+ "similar-asserts",
+ "skrifa",
+ "smallvec",
+ "snipe-ecolor",
+ "snipe-emath",
+ "snipe-epaint-default-fonts",
+ "unicode-bidi",
+ "unicode-general-category",
+ "unicode-properties",
+ "unicode-script",
+ "unicode-segmentation",
+ "vello_cpu",
+]
+
+[[package]]
+name = "snipe-epaint-default-fonts"
+version = "0.37.0"
+dependencies = [
+ "brotli",
+ "brotli-decompressor",
+]
+
+[[package]]
 name = "socket2"
 version = "0.6.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4779,8 +4779,8 @@ dependencies = [
 name = "styling_engine"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -4793,9 +4793,9 @@ checksum = "13c2bddecc57b384dee18652358fb23172facb8a2c51ccc10d74c157bdea3292"
 name = "svg_glyph"
 version = "0.1.0"
 dependencies = [
- "eframe",
- "egui_extras",
  "env_logger",
+ "snipe-eframe",
+ "snipe-egui-extras",
 ]
 
 [[package]]
@@ -4897,59 +4897,59 @@ dependencies = [
 name = "test_background_logic"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
 name = "test_egui_extras_compilation"
 version = "0.1.0"
 dependencies = [
- "eframe",
- "egui_extras",
+ "snipe-eframe",
+ "snipe-egui-extras",
 ]
 
 [[package]]
 name = "test_inline_glow_paint"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
 name = "test_inspection_hidden_window"
 version = "0.1.0"
 dependencies = [
- "eframe",
- "egui_inspection",
  "env_logger",
  "log",
+ "snipe-eframe",
+ "snipe-egui-inspection",
 ]
 
 [[package]]
 name = "test_size_pass"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
 name = "test_ui_stack"
 version = "0.1.0"
 dependencies = [
- "eframe",
- "egui_extras",
  "env_logger",
+ "snipe-eframe",
+ "snipe-egui-extras",
 ]
 
 [[package]]
 name = "test_viewports"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -5376,8 +5376,8 @@ dependencies = [
 name = "user_attention"
 version = "0.1.0"
 dependencies = [
- "eframe",
  "env_logger",
+ "snipe-eframe",
 ]
 
 [[package]]
@@ -5651,6 +5651,19 @@ dependencies = [
  "bitflags 2.13.1",
  "wayland-backend",
  "wayland-client",
+ "wayland-scanner",
+]
+
+[[package]]
+name = "wayland-protocols-plasma"
+version = "0.3.12"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2b6d8cf1eb2c1c31ed1f5643c88a6e53538129d4af80030c8cabd1f9fa884d91"
+dependencies = [
+ "bitflags 2.13.1",
+ "wayland-backend",
+ "wayland-client",
+ "wayland-protocols",
  "wayland-scanner",
 ]
 
@@ -6150,7 +6163,8 @@ checksum = "589f6da84c646204747d1270a2a5661ea66ed1cced2631d546fdfb155959f9ec"
 [[package]]
 name = "winit"
 version = "0.30.13"
-source = "git+https://github.com/steve12345585/snipe-winit?rev=60d49bec0ab21a0f085dd0f89587771d42fdeda4#60d49bec0ab21a0f085dd0f89587771d42fdeda4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a6755fa58a9f8350bd1e472d4c3fcc25f824ec358933bba33306d0b63df5978d"
 dependencies = [
  "ahash",
  "android-activity",
@@ -6189,6 +6203,7 @@ dependencies = [
  "wayland-backend",
  "wayland-client",
  "wayland-protocols",
+ "wayland-protocols-plasma",
  "web-sys",
  "web-time",
  "windows-sys 0.52.0",
@@ -6614,3 +6629,8 @@ dependencies = [
  "syn 3.0.5",
  "winnow",
 ]
+
+[[patch.unused]]
+name = "snipe-winit"
+version = "0.30.13"
+source = "git+https://github.com/steve12345585/snipe-winit?rev=e1b98f89a93430392b5aad0c106873e691c2d013#e1b98f89a93430392b5aad0c106873e691c2d013"

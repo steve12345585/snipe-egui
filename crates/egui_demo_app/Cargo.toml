@@ -6,7 +6,7 @@ license.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 publish = false
-default-run = "egui_demo_app"
+default-run = "snipe-egui-demo-app"
 
 [package.metadata.cargo-shear]
 ignored = ["image", "profiling", "wasm-bindgen-futures"]

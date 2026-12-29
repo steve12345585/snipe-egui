@@ -70,7 +70,7 @@ egui_glow = { version = "0.37.0", path = "crates/egui_glow", package = "snipe-eg
 egui_inspection = { version = "0.37.0", path = "crates/egui_inspection", package = "snipe-egui-inspection", default-features = false }
 egui_kittest = { version = "0.37.0", path = "crates/egui_kittest", package = "snipe-egui-kittest", default-features = false }
 egui_system_font_provider = { version = "0.37.0", path = "crates/egui_system_font_provider", package = "snipe-egui-system-font-provider", default-features = false }
-eframe = { version = "0.37.0", path = "crates/eframe", default-features = false }
+eframe = { version = "0.37.0", path = "crates/eframe", package = "snipe-eframe", default-features = false }
 
 accesskit = "0.25.0"
 accesskit_consumer = "0.39.0"
