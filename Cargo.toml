@@ -174,12 +174,12 @@ webbrowser = "1.2.4" # 1.2.2 fixes RUSTSEC-2026-0257 (`BROWSER` argument injecti
 # `wgpu` is held at 30.0.0 in `Cargo.lock`: 30.0.1 needs wasm-bindgen-futures 0.4.77, which would force a wasm-bindgen bump
 wgpu = { version = "30.0", default-features = false, features = ["std"] }
 windows-sys = "0.61.2"
-winit = { version = "0.30.13", default-features = false }
+winit = { git = "https://github.com/steve12345585/snipe-winit", rev = "943b5d1224d21f56b79c960eaa189fc5a0240790", default-features = false }
 
 # The Craft suite's reviewed immutable winit fork, including native lifecycle, clipboard,
 # IME and Latin-letter shortcut support.
 [patch.crates-io]
-winit = { git = "https://github.com/steve12345585/snipe-winit", rev = "e1b98f89a93430392b5aad0c106873e691c2d013", package = "snipe-winit" }
+winit = { git = "https://github.com/steve12345585/snipe-winit", rev = "943b5d1224d21f56b79c960eaa189fc5a0240790" }
 
 [workspace.lints.rust]
 unsafe_code = "deny"
