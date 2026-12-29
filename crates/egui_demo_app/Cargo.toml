@@ -1,12 +1,12 @@
 [package]
-name = "snipe-egui-demo-app"
+name = "egui_demo_app"
 version.workspace = true
 authors = ["Emil Ernerfeldt <emil.ernerfeldt@gmail.com>"]
 license.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 publish = false
-default-run = "snipe-egui-demo-app"
+default-run = "egui_demo_app"
 
 [package.metadata.cargo-shear]
 ignored = ["image", "profiling", "wasm-bindgen-futures"]

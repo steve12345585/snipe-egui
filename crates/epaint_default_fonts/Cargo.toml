@@ -1,5 +1,5 @@
 [package]
-name = "snipe-epaint-default-fonts"
+name = "epaint_default_fonts"
 version.workspace = true
 authors = ["Emil Ernerfeldt <emil.ernerfeldt@gmail.com>"]
 description = "Default fonts for use in epaint / egui"

@@ -1,5 +1,5 @@
 [package]
-name = "snipe-egui-system-font-provider"
+name = "egui_system_font_provider"
 version.workspace = true
 authors = ["Emil Ernerfeldt <emil.ernerfeldt@gmail.com>"]
 description = "Load system fonts on demand for characters the egui fonts lack"

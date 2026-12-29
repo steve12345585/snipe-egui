@@ -1,5 +1,5 @@
 [package]
-name = "snipe-egui-demo-lib"
+name = "egui_demo_lib"
 version.workspace = true
 authors = ["Emil Ernerfeldt <emil.ernerfeldt@gmail.com>"]
 description = "Example library for egui"

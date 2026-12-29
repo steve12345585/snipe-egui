@@ -1,5 +1,5 @@
 [package]
-name = "snipe-egui-inspection"
+name = "egui_inspection"
 version.workspace = true
 authors = ["Lucas Meurer <hi@lucasmerlin.me>", "Emil Ernerfeldt <emil.ernerfeldt@gmail.com>"]
 description = "Protocol and egui::Plugin for inspection of egui apps"

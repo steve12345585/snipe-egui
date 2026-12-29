@@ -1,5 +1,5 @@
 [package]
-name = "snipe-egui-kittest"
+name = "egui_kittest"
 version.workspace = true
 authors = ["Lucas Meurer <hi@lucasmerlin.me>", "Emil Ernerfeldt <emil.ernerfeldt@gmail.com>"]
 description = "Testing library for egui based on kittest and AccessKit"

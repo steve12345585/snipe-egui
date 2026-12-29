@@ -1,5 +1,5 @@
 [package]
-name = "snipe-egui-wgpu"
+name = "egui-wgpu"
 version.workspace = true
 description = "Bindings for using egui natively using the wgpu library"
 authors = [

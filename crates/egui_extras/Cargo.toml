@@ -1,5 +1,5 @@
 [package]
-name = "snipe-egui-extras"
+name = "egui_extras"
 version.workspace = true
 authors = [
   "Dominik Rössler <dominik@freshx.de>",
@@ -109,5 +109,5 @@ ehttp = { workspace = true, optional = true }
 [dev-dependencies]
 egui = { workspace = true, features = ["default_fonts"] }
 # Can't use a workspace dependency here since that adds a cyclic dep during publish
-egui_kittest = { path = "../egui_kittest", package = "snipe-egui-kittest", features = ["snapshot", "wgpu"] }
+egui_kittest = { path = "../egui_kittest", features = ["snapshot", "wgpu"] }
 tempfile.workspace = true
