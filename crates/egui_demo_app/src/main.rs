@@ -66,7 +66,7 @@ fn main() {
     let result = eframe::run_native(
         "egui demo app",
         options,
-        Box::new(|cc| Ok(Box::new(egui_demo_app::WrapApp::new(cc)))),
+        Box::new(|cc| Ok(Box::new(snipe_egui_demo_app::WrapApp::new(cc)))),
     );
 
     match result {

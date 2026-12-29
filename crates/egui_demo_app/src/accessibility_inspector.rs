@@ -17,7 +17,7 @@ use egui::{
 ///
 /// Add via
 /// ```
-/// # use egui_demo_app::accessibility_inspector::AccessibilityInspectorPlugin;
+/// # use snipe_egui_demo_app::accessibility_inspector::AccessibilityInspectorPlugin;
 /// # let ctx = egui::Context::default();
 /// ctx.add_plugin(AccessibilityInspectorPlugin::default());
 /// ```
