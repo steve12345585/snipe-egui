@@ -1,5 +1,5 @@
 [package]
-name = "epaint"
+name = "snipe-epaint"
 version.workspace = true
 authors = ["Emil Ernerfeldt <emil.ernerfeldt@gmail.com>"]
 description = "Minimal 2D graphics library for GUI work"

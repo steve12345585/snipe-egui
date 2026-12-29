@@ -1,5 +1,5 @@
 [package]
-name = "egui-winit"
+name = "snipe-egui-winit"
 version.workspace = true
 authors = ["Emil Ernerfeldt <emil.ernerfeldt@gmail.com>"]
 description = "Bindings for using egui with winit"

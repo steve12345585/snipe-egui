@@ -1,5 +1,5 @@
 [package]
-name = "egui_demo_app"
+name = "snipe-egui-demo-app"
 version.workspace = true
 authors = ["Emil Ernerfeldt <emil.ernerfeldt@gmail.com>"]
 license.workspace = true
